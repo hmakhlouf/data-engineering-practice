@@ -4,22 +4,6 @@ Questions from [PrepInsta's IBM coding page](https://prepinsta.com/ibm/coding/),
 rewritten in my own words and solved in simple Python. Each file has the
 problem, a sample, a commented solution, time/space complexity and tests.
 
-## What the IBM process looks like
-
-From [practiceaptitudetests.com's IBM page](https://www.practiceaptitudetests.com/top-employer-profiles/ibm-assessments/)
-(a third-party site, not IBM itself):
-
-- **IPAT online aptitude test**: a numerical series test (20 questions, find the next number in a sequence),
-  a numerical reasoning test (20 multiple-choice questions, about 2 min 15 s each, on ratios, percentages,
-  fractions and algebra), a cognitive ability game and a learning agility assessment.
-- **Second application form** about skills, motivation and IBM.
-- **Assessment centre**: an IPAT re-test, two group exercises, a presentation and a written case study.
-- **Final interview** (about an hour, competency based, STAR examples).
-
-That page does **not** describe a coding test, so the Python questions below come from PrepInsta.
-Technical roles may add a role-specific test. The math-and-sequence questions here
-(HCF, LCM, binary, Fibonacci) are also good warm-up for the numerical series section.
-
 ## How to use
 
 Run any file with `python3 <file>`; it prints `All tests passed` when it works.
