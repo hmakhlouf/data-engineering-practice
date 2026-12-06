@@ -24,5 +24,5 @@ My space for **learning and practice** in data engineering, with a section for *
 
 ## Running a Python exercise
 ```bash
-python interview-practice/two_sum.py
+python python/two_sum.py
 ```
