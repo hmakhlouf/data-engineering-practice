@@ -10,7 +10,7 @@ My space for **learning and practice** in data engineering, with a section for *
 ## Folder layout
 | Folder                | What goes in it |
 |-----------------------|-----------------|
-| `interview-practice/` | Interview and assessment-style problems |
+| `interview-prep&practice/` | Interview and assessment-style problems |
 | `python/`             | Python fundamentals and practice exercises |
 | `scala/`              | Scala fundamentals and practice exercises |
 | `pyspark/`            | PySpark exercises (DataFrames, transformations, joins) |
